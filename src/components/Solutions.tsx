@@ -105,8 +105,8 @@ export default function Solutions() {
   return (
     <section id="services" className="py-14 sm:py-16 lg:py-10 xl:py-12 2xl:py-14 3xl:py-20 bg-white relative overflow-hidden">
       {/* Background decorative icon */}
-      <div className="absolute top-1/2 -translate-y-1/2 -left-20 opacity-[0.07] pointer-events-none">
-        <BrandIcon className="w-[600px] h-auto" color="#032742" />
+      <div className="absolute top-1/2 -translate-y-1/2 -left-12 opacity-[0.07] pointer-events-none">
+        <BrandIcon className="w-[260px] sm:w-[320px] lg:w-[380px] h-auto" color="#032742" />
       </div>
 
       {/* Header — left text + arrows top right on desktop */}
@@ -159,7 +159,7 @@ export default function Solutions() {
         </div>
 
         {/* Mobile arrows — below the cards */}
-        <div className="flex lg:hidden justify-center mt-2">{arrows}</div>
+        <div className="flex lg:hidden px-4 sm:px-6 mt-2">{arrows}</div>
       </div>
     </section>
   );
